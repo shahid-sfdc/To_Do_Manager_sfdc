@@ -1,0 +1,66 @@
+<template>
+  <div class="slds-grid slds-gutters">
+    <div class="slds-col">
+  <lightning-card  variant="Narrow"  title="Create Task" icon-name="standard:account">
+    <div class="slds-p-around_medium">
+
+      <lightning-input type="text" label="Enter some text" name="task" onchange={value} required message-when-value-missing="Name is required." message-when-pattern-mismatch="Only letters and spaces allowed." pattern="^[A-Za-z ]+$" value ={userTask} ></lightning-input>
+
+      <lightning-input type="date" name="date" value ={userDate} label="Enter a date" onchange={value}>
+      </lightning-input>
+      <div class="slds-p-top_medium"><lightning-button variant="success" label="Add Task" title="Task Added" onclick={handleClick}></lightning-button>
+        <lightning-button variant="success" label="Reset" title="Reset" class="slds-p-left_small" onclick={handleReset}></lightning-button>
+      </div>
+      
+      
+    </div>     
+</lightning-card>
+</div>
+<div class="slds-col">
+<lightning-card  variant="Narrow"  title="Incomplete Tasks" icon-name="standard:account">
+  <template lwc:if={incompleteTasks}>
+    <template for:each={incompleteTasks} for:item="currentItem" for:index="index">
+      <div key ={currentItem.task} class ="TaskBox">
+        <div class="slds-grid slds-gutters">
+          <div class="slds-col">
+        <p data-id="col1">{currentItem.task}</p>
+        <p>{currentItem.date}</p>
+        </div>
+        <div class="slds-col">
+          <div class="slds-m-around_x-small">
+          
+          <lightning-button variant="destructive"  title="Delete action with destructive variant" icon-name="utility:delete" onclick={deleteTask} name={index}></lightning-button>
+          
+          
+          <lightning-button variant="brand"  title="Add a Task" icon-name="action:approval" class="slds-m-left_x-small" onclick={addTask} name={index}></lightning-button>
+          
+        </div>
+          </div>
+        </div>
+      </div>
+    
+    </template>
+  </template>
+</lightning-card>
+</div>
+
+<div class="slds-col">
+<lightning-card  variant="Narrow"  title="Completed Task" icon-name="standard:account">
+  <template lwc:if={completedTasks}>
+    <template for:each={completedTasks} for:item="currentItem" for:index="index">
+      <div key ={currentItem.task} class ="TaskBox">
+        <div class="slds-grid slds-gutters">
+          <div class="slds-col">
+        <p data-id="col1">{currentItem.task}</p>
+        <p>{currentItem.date}</p>
+        </div>
+        </div>
+      </div>
+      </template>
+    </template>
+
+</lightning-card>
+</div>
+</div>
+    
+</template>
