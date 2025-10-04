@@ -40,25 +40,29 @@ Users can enter task details and assign a due date.
 
 ### 2. Add Task with Date Picker  
 Select the task date using the Lightning date picker component.  
-![Add Task with Date]
+<img width="1437" height="647" alt="Screenshot 2025-10-04 at 9 08 29 PM" src="https://github.com/user-attachments/assets/974d6482-f7d7-4e37-8d05-c0f59c93010d" />
+
 
 ---
 
 ### 3. Incomplete Task Section  
 Tasks are added to **Incomplete Tasks** with options to mark complete ✅ or delete 🗑️.  
-![Incomplete Tasks]
+<img width="1427" height="373" alt="Screenshot 2025-10-04 at 9 08 42 PM" src="https://github.com/user-attachments/assets/652f929e-3022-4bbe-9b90-cbce0f4ca7b9" />
+
 
 ---
 
 ### 4. Completed Task Section  
 Once marked complete, tasks appear under the **Completed Task** section.  
-![Completed Tasks]
+<img width="1440" height="419" alt="Screenshot 2025-10-04 at 9 08 50 PM" src="https://github.com/user-attachments/assets/fcd6e3b2-fb56-4504-b3ab-5c487d13d609" />
+
 
 ---
 
 ### 5. Duplicate Task Validation  
 Adding a duplicate task shows an error message:  
-![Duplicate Task]
+<img width="1433" height="598" alt="image" src="https://github.com/user-attachments/assets/df830021-4d4c-4ae5-92f7-d8987a9ae80b" />
+
 ---
 
 ## 🛠️ Tech Stack
