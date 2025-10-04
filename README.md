@@ -33,7 +33,8 @@ This project demonstrates how to create, manage, and track tasks with an intuiti
 
 ### 1. Create a Task  
 Users can enter task details and assign a due date.  
- (<Screenshot 2025-10-04 at 9.08.13 PM.png>)
+<img width="1440" height="387" alt="Screenshot 2025-10-04 at 9 08 13 PM" src="https://github.com/user-attachments/assets/38e8c476-3f6a-44d6-b7d7-21d12dcfa25c" />
+
 
 ---
 
